@@ -4,6 +4,8 @@ A portfolio-grade streetwear e-commerce concept built with **only HTML, CSS and 
 
 DRIFTLINE is a fictional Lagos-born label selling sneakers, clothing and accessories. The site covers the whole shopping journey: an animated home page, a filterable shop, product pages, a persistent cart with checkout, and brand and contact pages. Every interaction is hand-written with modern browser APIs.
 
+**Live demo:** https://driftline-green.vercel.app/
+
 > ⚠️ Concept project. No real orders or payments are processed.
 
 ---
@@ -175,3 +177,22 @@ driftline/
 Photography from [Unsplash](https://unsplash.com) under the Unsplash License. Some product photos show third-party brand logos and are used only as placeholders for this non-commercial concept. Swap them in `js/products.js` before any commercial use.
 
 3D sneaker: ["MaterialsVariantsShoe"](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe) © 2020 Shopify Inc., licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modified: a single colourway kept and recoloured to DRIFTLINE lime, textures resized from 2048px to 1024px.
+
+---
+
+## 🤝 Contributing
+
+Issues and pull requests are welcome.
+
+1. Fork the repo and create a branch: `git checkout -b fix/short-description`
+2. Run it locally with `npm run start` and check your change at mobile and desktop widths, with reduced motion on and off.
+3. Keep it dependency free: no frameworks, libraries or build step.
+4. Open a pull request that explains what changed and why, with a screenshot for visual changes.
+
+---
+
+## 📄 License
+
+The code is released under the [MIT License](LICENSE).
+
+Photos and the 3D model keep their own licences, listed in Credits above. Replace the placeholder product photos before any commercial use.

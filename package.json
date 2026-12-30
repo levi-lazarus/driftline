@@ -2,6 +2,8 @@
   "name": "driftline",
   "version": "1.0.0",
   "description": "DRIFTLINE — a vanilla HTML/CSS/JS streetwear e-commerce concept.",
+  "license": "MIT",
+  "author": "Levi Lazarus",
   "private": true,
   "type": "module",
   "scripts": {
